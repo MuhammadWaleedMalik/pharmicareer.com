@@ -18,10 +18,10 @@ export default function AboutPage() {
   ];
 
   return (
-    <PageLayout title="About Healthecareer" subtitle="25 years of connecting healthcare talent with world-class employers" breadcrumb="About">
+    <PageLayout title="About Pharmicareer" subtitle="25 years of connecting healthcare talent with world-class employers" breadcrumb="About">
       {/* Hero */}
       <div className="relative h-64 rounded-2xl overflow-hidden mb-10 shadow-xl">
-        <Image src="/hero-banner.png" alt="About Healthecareer" fill className="object-cover" />
+        <Image src="/hero-banner.png" alt="About Pharmicareer" fill className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#5CAFC5]/90 via-[#5CAFC5]/60 to-transparent" />
         <div className="absolute inset-0 flex items-center px-10">
           <div className="text-white max-w-lg">
@@ -51,7 +51,7 @@ export default function AboutPage() {
       <div className="bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl p-8 text-white mb-10 shadow-xl">
         <h2 className="text-2xl font-black mb-4 flex items-center gap-2"><span className="text-[#5CAFC5]">🎯</span> Our Mission</h2>
         <p className="text-gray-300 leading-relaxed text-base mb-4">
-          Healthecareer was founded with a single purpose: to make it easier for healthcare professionals to find meaningful careers and for employers to discover exceptional talent. Over 25 years, we have grown from a small pharmaceutical job board into the most trusted healthcare career platform in Europe.
+          Pharmicareer was founded with a single purpose: to make it easier for healthcare professionals to find meaningful careers and for employers to discover exceptional talent. Over 25 years, we have grown from a small pharmaceutical job board into the most trusted healthcare career platform in Europe.
         </p>
         <p className="text-gray-300 leading-relaxed text-base">
           We believe that when the right person finds the right role, patients ultimately benefit. That belief drives every feature we build, every partnership we form, and every candidate we serve.
@@ -89,7 +89,7 @@ export default function AboutPage() {
       </div>
 
       <div className="bg-gradient-to-r from-[#5CAFC5] to-[#4a9fb5] rounded-2xl p-8 text-center text-white shadow-xl">
-        <h3 className="text-2xl font-black mb-2">Ready to Join Healthecareer?</h3>
+        <h3 className="text-2xl font-black mb-2">Ready to Join Pharmicareer?</h3>
         <p className="text-white/80 mb-6 max-w-md mx-auto text-sm">Whether you're searching for your next role or seeking exceptional healthcare talent, we're here to help.</p>
         <div className="flex gap-3 justify-center flex-wrap">
           <Link href="/find-job" className="bg-white text-[#5CAFC5] px-6 py-2.5 rounded-xl font-bold hover:bg-gray-50 transition-colors shadow-md text-sm">Find a Job</Link>

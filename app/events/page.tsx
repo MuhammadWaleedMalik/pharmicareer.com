@@ -42,7 +42,7 @@ const events = [
     attending: 450,
   },
   {
-    title: 'Healthecareer Annual Job Fair & Networking',
+    title: 'Pharmicareer Annual Job Fair & Networking',
     date: '15 Oct 2026',
     location: 'Manchester, UK',
     type: 'Job Fair',
@@ -91,7 +91,7 @@ export default function EventsPage() {
 
       <div className="mt-8 bg-gradient-to-r from-[#5CAFC5] to-[#4a9fb5] rounded-2xl p-8 text-white text-center shadow-xl">
         <h3 className="text-xl font-black mb-2">Hosting a Healthcare Event?</h3>
-        <p className="text-white/80 mb-4 text-sm">List your conference, webinar, or summit on Healthecareer and reach 48,000+ professionals.</p>
+        <p className="text-white/80 mb-4 text-sm">List your conference, webinar, or summit on Pharmicareer and reach 48,000+ professionals.</p>
         <button className="bg-white text-[#5CAFC5] px-6 py-2.5 rounded-xl font-bold hover:bg-gray-50 transition-colors shadow-md">
           Submit Your Event
         </button>

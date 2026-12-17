@@ -46,7 +46,7 @@ export default function EmployersPage() {
   return (
     <PageLayout
       title="For Employers"
-      subtitle="Hire top healthcare and pharmaceutical talent with Healthecareer"
+      subtitle="Hire top healthcare and pharmaceutical talent with Pharmicareer"
       breadcrumb="Employers"
     >
       {/* Hero */}

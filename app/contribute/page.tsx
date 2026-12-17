@@ -3,10 +3,10 @@ import Link from 'next/link';
 
 export default function ContributePage() {
   return (
-    <PageLayout title="Contribute" subtitle="Share your expertise with the Healthecareer community" breadcrumb="Community">
+    <PageLayout title="Contribute" subtitle="Share your expertise with the Pharmicareer community" breadcrumb="Community">
       <div className="max-w-3xl">
         <div className="bg-gradient-to-br from-[#5CAFC5]/10 to-[#F8B22E]/5 border border-[#5CAFC5]/20 rounded-2xl p-8 mb-8">
-          <h2 className="text-2xl font-bold text-gray-800 mb-3">Write for Healthecareer</h2>
+          <h2 className="text-2xl font-bold text-gray-800 mb-3">Write for Pharmicareer</h2>
           <p className="text-gray-600 mb-4">We welcome contributions from healthcare professionals, recruiters, academic researchers, and industry experts. Share your insights with 48,000+ readers.</p>
           <div className="grid grid-cols-3 gap-4">
             {['Articles & Features', 'Career Guides', 'Industry Analysis'].map(t => (

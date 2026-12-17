@@ -98,7 +98,7 @@ export default function PartnersPage() {
 
       {/* Become a Partner CTA */}
       <div className="bg-gradient-to-r from-[#5CAFC5] to-[#4a9fb5] rounded-2xl p-8 text-center text-white shadow-xl">
-        <h3 className="text-2xl font-black mb-2">Become a Healthecareer Partner</h3>
+        <h3 className="text-2xl font-black mb-2">Become a Pharmicareer Partner</h3>
         <p className="text-white/80 mb-6 max-w-xl mx-auto">Join our growing ecosystem of healthcare innovators and connect with thousands of professionals and employers.</p>
         <Link href="/contact" className="bg-white text-[#5CAFC5] px-8 py-3 rounded-xl font-bold hover:bg-gray-50 transition-colors shadow-md inline-block">
           Get in Touch

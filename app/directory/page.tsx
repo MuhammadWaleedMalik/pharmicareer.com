@@ -21,7 +21,7 @@ export default function DirectoryPage() {
   return (
     <PageLayout
       title="Company Directory"
-      subtitle="Explore leading healthcare and pharmaceutical employers on Healthecareer"
+      subtitle="Explore leading healthcare and pharmaceutical employers on Pharmicareer"
       breadcrumb="Directory"
     >
       {/* Search */}

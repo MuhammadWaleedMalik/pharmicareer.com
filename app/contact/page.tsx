@@ -23,7 +23,7 @@ export default function ContactPage() {
   };
 
   return (
-    <PageLayout title="Contact Us" subtitle="Get in touch with the Healthecareer team" breadcrumb="Support">
+    <PageLayout title="Contact Us" subtitle="Get in touch with the Pharmicareer team" breadcrumb="Support">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Contact Info */}
         <div className="space-y-4">

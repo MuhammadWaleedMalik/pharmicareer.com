@@ -4,7 +4,7 @@ export default function GuidelinesPage() {
   const sections = [
     {
       title: '1. Editorial Independence',
-      content: 'Healthecareer maintains complete editorial independence from commercial interests. Advertisers and partners do not influence editorial content. All editorial decisions are made solely by our editorial team.',
+      content: 'Pharmicareer maintains complete editorial independence from commercial interests. Advertisers and partners do not influence editorial content. All editorial decisions are made solely by our editorial team.',
     },
     {
       title: '2. Accuracy & Verification',
@@ -33,7 +33,7 @@ export default function GuidelinesPage() {
       <div className="max-w-3xl">
         <div className="bg-[#5CAFC5]/5 border border-[#5CAFC5]/20 rounded-2xl p-6 mb-8">
           <p className="text-gray-700 leading-relaxed">
-            Healthecareer is committed to producing high-quality, accurate, and impartial editorial content across all our publications. These guidelines govern all content published on our platform, whether by our internal team or external contributors.
+            Pharmicareer is committed to producing high-quality, accurate, and impartial editorial content across all our publications. These guidelines govern all content published on our platform, whether by our internal team or external contributors.
           </p>
         </div>
 

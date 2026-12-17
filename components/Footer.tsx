@@ -5,7 +5,7 @@ import { Facebook, Twitter, Linkedin, Youtube, ArrowUp } from 'lucide-react';
 
 export default function Footer() {
   const footerLinks = {
-    'Healthecareer': [
+    'Pharmicareer': [
       { label: 'About Us', href: '/about' },
       { label: 'Contact Us', href: '/contact' },
       { label: 'Partners', href: '/partners' },
@@ -92,13 +92,13 @@ export default function Footer() {
       <footer className="bg-gray-800 text-gray-300 py-6 px-6">
         <div className="max-w-[1400px] mx-auto">
           <p className="text-xs mb-2">
-            Healthecareer is Europe's leading industry-sponsored portal for the Healthcare & Pharmaceutical sector, providing jobs, news, and resources.
+            Pharmicareer is Europe's leading industry-sponsored portal for the Healthcare & Pharmaceutical sector, providing jobs, news, and resources.
           </p>
           <p className="text-xs mb-3">
             The information provided on Healthecareer.com is designed to support, not replace, professional medical advice.
           </p>
           <div className="flex flex-wrap items-center justify-between text-xs text-gray-500 gap-2 border-t border-gray-700 pt-4">
-            <p>Copyright © 2026 HEALTHECAREER LTD. All rights reserved.</p>
+            <p>Copyright © 2026 Pharmicareer LTD. All rights reserved.</p>
             <div className="flex gap-4">
               <Link href="/privacy" className="hover:text-[#5CAFC5] transition-colors">Privacy</Link>
               <Link href="/legal" className="hover:text-[#5CAFC5] transition-colors">Terms</Link>

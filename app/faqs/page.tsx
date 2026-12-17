@@ -36,7 +36,7 @@ const faqs = [
     category: 'Applications',
   },
   {
-    q: 'Is Healthecareer free to use?',
+    q: 'Is Pharmicareer free to use?',
     a: 'Job Seekers can browse and apply to jobs completely free. Employers can post jobs for free, with premium listing options available for increased visibility.',
     category: 'Pricing',
   },
@@ -66,7 +66,7 @@ export default function FAQsPage() {
   return (
     <PageLayout
       title="Frequently Asked Questions"
-      subtitle="Everything you need to know about using Healthecareer"
+      subtitle="Everything you need to know about using Pharmicareer"
       breadcrumb="Help"
     >
       {/* Category Filter */}

@@ -7,7 +7,7 @@ export default function LegalPage() {
         {[
           {
             title: 'Terms of Service',
-            content: 'By accessing Healthecareer, you agree to these terms. You must not misuse our services, create false accounts, or post fraudulent job listings. We reserve the right to remove content or suspend accounts that violate our policies. Our platform is intended for legitimate healthcare employment purposes only.',
+            content: 'By accessing Pharmicareer, you agree to these terms. You must not misuse our services, create false accounts, or post fraudulent job listings. We reserve the right to remove content or suspend accounts that violate our policies. Our platform is intended for legitimate healthcare employment purposes only.',
           },
           {
             title: 'Privacy Policy',
@@ -23,7 +23,7 @@ export default function LegalPage() {
           },
           {
             title: 'Limitation of Liability',
-            content: 'Healthecareer acts as an intermediary between job seekers and employers. We do not guarantee employment outcomes or verify all employer claims beyond our standard review process. We are not liable for employment decisions made by either party.',
+            content: 'Pharmicareer acts as an intermediary between job seekers and employers. We do not guarantee employment outcomes or verify all employer claims beyond our standard review process. We are not liable for employment decisions made by either party.',
           },
         ].map((s, i) => (
           <div key={i} className="border border-gray-200 rounded-2xl p-6 hover:border-[#5CAFC5]/50 transition-colors">
@@ -37,7 +37,7 @@ export default function LegalPage() {
 
         <div className="bg-gray-50 rounded-2xl p-4 border border-gray-200">
           <p className="text-xs text-gray-500">
-            <strong>Healthecareer Ltd</strong> • Registered in England & Wales • Company No. 04829461<br />
+            <strong>Pharmicareer Ltd</strong> • Registered in England & Wales • Company No. 04829461<br />
             Registered office: 25 Kings Road, London, EC1A 1BB<br />
             Last updated: April 2026 • For legal enquiries: contact@pharmicareer.invalid
           </p>

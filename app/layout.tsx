@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: 'Find and post healthcare jobs. Connect employers with top healthcare professionals worldwide.',
   keywords: 'healthcare jobs, pharmaceutical careers, clinical jobs, medical professionals',
   openGraph: {
-    title: 'Healthecareer – Healthcare Job Portal',
+    title: 'Pharmicareer – Healthcare Job Portal',
     description: 'Find and post healthcare jobs. Connect employers with top healthcare professionals worldwide.',
     images: [{ url: '/hero-banner.png' }],
   },

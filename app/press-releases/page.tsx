@@ -3,13 +3,13 @@ import Image from 'next/image';
 
 const releases = [
   {
-    title: 'Healthecareer Celebrates 25 Years of Connecting Healthcare Talent',
+    title: 'Pharmicareer Celebrates 25 Years of Connecting Healthcare Talent',
     date: '14 Apr 2026',
-    org: 'Healthecareer Ltd',
+    org: 'Pharmicareer Ltd',
     excerpt: 'We are proud to announce a quarter-century of dedicated service to the healthcare and pharmaceutical recruitment industry, having placed over 250,000 professionals worldwide.',
   },
   {
-    title: 'BioNTech and Healthecareer Partner on Talent Pipeline Initiative',
+    title: 'BioNTech and Pharmicareer Partner on Talent Pipeline Initiative',
     date: '10 Apr 2026',
     org: 'BioNTech SE',
     excerpt: 'A new strategic partnership will create accelerated hiring pathways for RNA technology specialists across Europe and North America.',
@@ -44,7 +44,7 @@ export default function PressReleasesPage() {
   return (
     <PageLayout
       title="Press Releases"
-      subtitle="Official announcements from Healthecareer and our industry partners"
+      subtitle="Official announcements from Pharmicareer and our industry partners"
       breadcrumb="News"
     >
       <div className="relative h-48 rounded-2xl overflow-hidden mb-8 shadow-xl">

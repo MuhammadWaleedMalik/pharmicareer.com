@@ -7,7 +7,7 @@ export default function FeaturedStory() {
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-white text-xl font-bold flex items-center gap-2">
           <span className="bg-white/20 px-2 py-0.5 rounded text-sm font-medium">📰 FEATURED</span>
-          Healthecareer Today Story
+          Pharmicareer Today Story
         </h2>
         <span className="bg-[#89898A] text-white px-4 py-1.5 rounded-full text-sm font-medium">
           UK outlines regulatory pathway for space medicines

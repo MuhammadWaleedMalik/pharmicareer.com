@@ -36,7 +36,7 @@ export default function Home() {
         <div className="relative h-48 overflow-hidden">
           <Image
             src="/hero-banner.png"
-            alt="Healthecareer - Healthcare Job Portal"
+            alt="Pharmicareer - Healthcare Job Portal"
             fill
             className="object-cover"
             priority
