@@ -31,7 +31,7 @@ export default function ContactPage() {
             <h3 className="font-bold text-lg mb-4">Get In Touch</h3>
             <div className="space-y-4">
               {[
-                { icon: Mail, label: 'Email', value: 'pharmicareer@info.com' },
+                { icon: Mail, label: 'Email', value: 'contact@pharmicareer.invalid' },
                 { icon: Phone, label: 'Phone', value: '12345678' },
                 { icon: MapPin, label: 'Address', value: '25 Kings Road, London, EC1A 1BB' },
                 { icon: Clock, label: 'Hours', value: 'Mon–Fri, 9:00 AM – 6:00 PM GMT' },
