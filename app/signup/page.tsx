@@ -56,14 +56,14 @@ function SignupContent() {
   const fields = {
     JobSeeker: [
       { name: 'name', label: 'Full Name', placeholder: 'John Smith', icon: User, required: true },
-      { name: 'email', label: 'Email Address', placeholder: 'john@email.com', type: 'email', icon: Mail, required: true },
+      { name: 'email', label: 'Email Address', placeholder: 'Email address', type: 'email', icon: Mail, required: true },
       { name: 'phoneNumber', label: 'Phone Number', placeholder: '+44 7xxx xxxxxx', icon: Phone },
       { name: 'profession', label: 'Profession / Job Title', placeholder: 'e.g. Clinical Research Associate', icon: Briefcase },
       { name: 'experience', label: 'Years of Experience', placeholder: 'e.g. 5 years in pharma', icon: Briefcase },
     ],
     Employer: [
       { name: 'name', label: 'Contact Name', placeholder: 'Jane Doe', icon: User, required: true },
-      { name: 'email', label: 'Business Email', placeholder: 'hr@company.com', type: 'email', icon: Mail, required: true },
+      { name: 'email', label: 'Business Email', placeholder: 'Email address', type: 'email', icon: Mail, required: true },
       { name: 'companyName', label: 'Company Name', placeholder: 'PharmaCorp Ltd', icon: Building2 },
       { name: 'phoneNumber', label: 'Phone Number', placeholder: '+44 7xxx xxxxxx', icon: Phone },
       { name: 'profession', label: 'Industry / Specialisation', placeholder: 'e.g. Pharmaceutical Manufacturing', icon: Briefcase },

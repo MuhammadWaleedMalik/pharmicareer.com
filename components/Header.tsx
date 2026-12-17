@@ -47,7 +47,7 @@ export default function Header() {
             </div>
             <div>
               <h1 className="text-3xl font-black tracking-tight leading-none">
-                <span className="text-[#5CAFC5]">HEALTHE</span>
+                <span className="text-[#5CAFC5]">PHARMI</span>
                 <span className="text-gray-200">CAREER</span>
               </h1>
               <p className="text-xs text-gray-400 font-normal mt-0.5">Healthcare Jobs & Industry Resources</p>

@@ -95,7 +95,7 @@ export default function Footer() {
             Pharmicareer is Europe's leading industry-sponsored portal for the Healthcare & Pharmaceutical sector, providing jobs, news, and resources.
           </p>
           <p className="text-xs mb-3">
-            The information provided on Healthecareer.com is designed to support, not replace, professional medical advice.
+            Pharmicareer covers pharmacy jobs and career resources.
           </p>
           <div className="flex flex-wrap items-center justify-between text-xs text-gray-500 gap-2 border-t border-gray-700 pt-4">
             <p>Copyright © 2026 Pharmicareer LTD. All rights reserved.</p>

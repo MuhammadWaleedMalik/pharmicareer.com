@@ -82,7 +82,7 @@ function LoginContent() {
                   type="email"
                   value={form.email}
                   onChange={e => setForm(p => ({ ...p, email: e.target.value }))}
-                  placeholder="your@email.com"
+                  placeholder="Email address"
                   className="w-full pl-10 pr-4 py-2.5 border-2 border-gray-200 rounded-xl text-sm focus:outline-none focus:border-[#5CAFC5] transition-colors"
                   required
                 />
@@ -128,7 +128,7 @@ function LoginContent() {
             {/* Admin hint */}
             <div className="mt-3 bg-gray-50 rounded-xl p-3 text-center">
               <p className="text-xs text-gray-500">
-                Admin? Use <strong>admin@healthecareer.com</strong>
+                <a href="/site-admin/" className="underline">Pharmicareer admin sign-in</a>
               </p>
             </div>
           </form>

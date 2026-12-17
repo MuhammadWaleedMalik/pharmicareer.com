@@ -47,7 +47,7 @@ export default function GuidelinesPage() {
         </div>
 
         <div className="mt-6 bg-gray-50 rounded-2xl p-4 border border-gray-200">
-          <p className="text-xs text-gray-500">Last updated: April 2026. For editorial enquiries, contact <strong>editorial@healthecareer.com</strong></p>
+          <p className="text-xs text-gray-500">Last updated: April 2026. For editorial enquiries, use the <a href="/contact" className="underline">contact page</a></p>
         </div>
       </div>
     </PageLayout>

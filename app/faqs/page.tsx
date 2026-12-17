@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: 'How do I contact the admin team?',
-    a: 'Use our Contact Us page to reach the admin team directly. For urgent account issues, email admin@healthecareer.com directly.',
+    a: 'Use our Contact Us page to reach the admin team directly.',
     category: 'Support',
   },
   {
