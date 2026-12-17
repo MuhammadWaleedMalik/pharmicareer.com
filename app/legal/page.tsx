@@ -39,7 +39,7 @@ export default function LegalPage() {
           <p className="text-xs text-gray-500">
             <strong>Healthecareer Ltd</strong> • Registered in England & Wales • Company No. 04829461<br />
             Registered office: 25 Kings Road, London, EC1A 1BB<br />
-            Last updated: April 2026 • For legal enquiries: legal@healthecareer.com
+            Last updated: April 2026 • For legal enquiries: pharmicareer@info.com
           </p>
         </div>
       </div>

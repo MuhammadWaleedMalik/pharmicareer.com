@@ -7,7 +7,9 @@ import { AuthProvider } from '@/lib/AuthContext';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Healthecareer – Healthcare Job Portal',
+  icons: {"icon":"/pharmicareer.png"},
+
+  title: "pharmicareer",
   description: 'Find and post healthcare jobs. Connect employers with top healthcare professionals worldwide.',
   keywords: 'healthcare jobs, pharmaceutical careers, clinical jobs, medical professionals',
   openGraph: {

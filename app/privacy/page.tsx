@@ -18,7 +18,7 @@ export default function PrivacyPage() {
           </div>
         ))}
         <div className="bg-gray-50 rounded-xl p-4 border border-gray-200 text-xs text-gray-500">
-          Last updated: April 2026 • Contact: privacy@healthecareer.com • ICO Registration: ZA123456
+          Last updated: April 2026 • Contact: pharmicareer@info.com • ICO Registration: ZA123456
         </div>
       </div>
     </PageLayout>
